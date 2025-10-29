@@ -1,0 +1,8 @@
+nav, main, aside {
+    width: 30%;
+    float: left;
+}
+
+footer {
+    clear: both;
+}
